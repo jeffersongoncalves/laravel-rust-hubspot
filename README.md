@@ -2,6 +2,10 @@
 
 # Laravel Rust HubSpot
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-hubspot?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-hubspot/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-hubspot/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-hubspot/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-hubspot?style=flat-square)](LICENSE.md)
+
 [HubSpot](https://www.hubspot.com/) API client for [Laravel for Rust](https://laravel.com/rust): CRM objects (contacts, companies, deals, tickets and custom objects) with search and associations, form submissions and marketing emails. Rate-limited calls (429) are retried.
 
 Rust port of [jeffersongoncalves/laravel-hubspot](https://github.com/jeffersongoncalves/laravel-hubspot). Same `crm(type)` resource and retry settings; failures are `Err` with HubSpot's status and message.

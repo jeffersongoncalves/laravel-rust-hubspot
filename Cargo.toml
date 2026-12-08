@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-hubspot"
+name = "jeffersongoncalves-laravel-rust-hubspot"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "HubSpot API client for Laravel for Rust: CRM objects (contacts, c
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-hubspot"
 keywords = ["laravel", "hubspot", "crm", "marketing", "api-client"]
+
+[lib]
+name = "laravel_rust_hubspot"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

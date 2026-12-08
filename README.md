@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-hubspot](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-hubspot = { git = "https://github.com/jeffersongoncalves/laravel-rust-hubspot" }
+laravel-rust-hubspot = "0.1"
 ```
 
 ```rust

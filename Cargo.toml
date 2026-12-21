@@ -12,7 +12,7 @@ keywords = ["laravel", "hubspot", "crm", "marketing", "api-client"]
 name = "laravel_rust_hubspot"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 serde_json = "1"
 
 [dev-dependencies]
